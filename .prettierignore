@@ -1,0 +1,15 @@
+node_modules
+package-lock.json
+.nuxt
+.nitro
+.output
+.cache
+dist
+coverage
+*.jpg
+*.png
+*.gif
+*.webp
+*.ico
+*.svg
+*.lock

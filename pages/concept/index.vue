@@ -28,6 +28,6 @@
 
 <script setup lang="ts">
 useHead({
-  title: 'コンセプト'
+  title: "コンセプト",
 })
 </script>

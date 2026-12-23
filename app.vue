@@ -7,7 +7,7 @@
 <script setup>
 useHead({
   titleTemplate: (titleChunk) => {
-    return titleChunk ? `${titleChunk} - mdn cafe` : 'mdn cafe'
+    return titleChunk ? `${titleChunk} - mdn cafe` : "mdn cafe"
   },
 })
 </script>

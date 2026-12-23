@@ -1,14 +1,14 @@
 /** @type {import('tailwindcss').Config} */
-module.exports = {
+export default {
   content: [
-    "./app.vue", // <= ドキュメントからさらに追加
+    "./app.vue",
     "./components/**/*.{vue,js}",
     "./layouts/**/*.vue",
     "./pages/**/*.vue",
     "./plugins/**/*.{js,ts}",
     "./nuxt.config.{js,ts}",
   ],
-  darkMode: 'media', // or 'media' or 'class'
+  darkMode: "media",
   theme: {
     extend: {},
   },

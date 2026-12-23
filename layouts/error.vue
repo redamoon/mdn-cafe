@@ -12,6 +12,6 @@
 
 <script lang="ts" setup>
 useHead({
-  title: 'PAGE NOT FOUND'
+  title: "PAGE NOT FOUND",
 })
 </script>

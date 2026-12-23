@@ -13,8 +13,8 @@
 
 <script setup lang="ts">
 interface Props {
-  title: string,
-  date: string,
+  title: string
+  date: string
   id: string
 }
 const { $formatDate } = useNuxtApp()

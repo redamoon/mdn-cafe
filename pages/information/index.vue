@@ -4,7 +4,7 @@
     <div class="w-full md:max-w-3xl mx-auto pt-20 px-6 md:px-0">
       <div class="mb-20">
         <layout-information-list
-          v-for="(item, index) in items.contents"
+          v-for="(item, index) in items?.contents"
           :id="item.id"
           :key="index"
           :date="item.date"
@@ -19,6 +19,6 @@
 <script setup lang="ts">
 const { data: items } = await useFetch("/api/info")
 useHead({
-  title: 'お知らせ',
+  title: "お知らせ",
 })
 </script>

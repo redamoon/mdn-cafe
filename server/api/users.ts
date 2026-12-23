@@ -1,3 +1,3 @@
-export default async () => {
+export default defineEventHandler(async () => {
   return await $fetch("https://jsonplaceholder.typicode.com/users")
-}
+})

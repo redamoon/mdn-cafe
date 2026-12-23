@@ -13,23 +13,23 @@
 defineProps({
   name: {
     type: String,
-      required: true,
+    required: true,
   },
   link: {
     type: String,
-      required: true,
+    required: true,
   },
   classPosition: {
     type: String,
-  default: "text-center",
+    default: "text-center",
   },
   classShape: {
     type: String,
-  default: "rounded-lg",
+    default: "rounded-lg",
   },
   classBackGroundColor: {
     type: String,
-  default: "bg-white",
+    default: "bg-white",
   },
   classBackGroundHoverColor: {
     type: String,
@@ -41,4 +41,3 @@ defineProps({
   },
 })
 </script>
-
