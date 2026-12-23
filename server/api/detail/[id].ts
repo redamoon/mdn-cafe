@@ -1,8 +1,9 @@
-import { ConfigType } from "~/types/microcms"
+import type { ConfigType } from "~/types/microcms"
 
 export default defineEventHandler(async (event) => {
   const config = useRuntimeConfig() as ConfigType
-  return await $fetch(`${config.public.apiUrl}/information/${event.context.params.id}`, {
+  const id = getRouterParam(event, "id")
+  return await $fetch(`${config.public.apiUrl}/information/${id}`, {
     headers: { "X-MICROCMS-API-KEY": config.apiKey },
   })
 })

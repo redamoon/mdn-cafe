@@ -4,7 +4,7 @@
     <div class="w-full md:max-w-3xl mx-auto pt-20 px-6 md:px-0">
       <div class="mb-20">
         <layout-menu-list
-          v-for="(item, index) in items.contents"
+          v-for="(item, index) in items?.contents"
           :key="index"
           :image="item.image"
           :image-url="item.image.url"
@@ -21,6 +21,6 @@
 <script setup lang="ts">
 const { data: items } = await useFetch("/api/menu")
 useHead({
-  title: 'メニュー'
+  title: "メニュー",
 })
 </script>

@@ -43,6 +43,6 @@
 
 <script setup lang="ts">
 useHead({
-  title: '店舗情報'
+  title: "店舗情報",
 })
 </script>

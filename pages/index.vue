@@ -8,7 +8,7 @@
       <base-heading> MdN Cafeのおすすめメニュー </base-heading>
       <div class="flex flex-wrap justify-between mb-20 md:mb-0">
         <layout-menu-list
-          v-for="(item, index) in menuItems.contents"
+          v-for="(item, index) in menuItems?.contents"
           :key="index"
           :image="item.image"
           :image-url="item.image.url"
@@ -26,7 +26,7 @@
       <base-heading>MdN Cafeのお知らせ</base-heading>
       <div class="mb-20">
         <layout-information-list
-          v-for="(item, index) in infoItems.contents"
+          v-for="(item, index) in infoItems?.contents"
           :id="item.id"
           :key="index"
           :date="item.date"

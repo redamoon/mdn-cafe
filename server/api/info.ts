@@ -1,4 +1,4 @@
-import { ConfigType } from "~/types/microcms"
+import type { ConfigType } from "~/types/microcms"
 
 export default defineEventHandler(async (event) => {
   const config = useRuntimeConfig() as unknown as ConfigType
